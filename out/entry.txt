@@ -1,0 +1,1 @@
+LGTM on a diff where the null check guards the wrong variable: forty files skimmed in ninety seconds, and the race condition got the same enthusiastic sign-off as the lunch order.
